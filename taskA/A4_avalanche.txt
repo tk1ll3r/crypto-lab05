@@ -1,0 +1,10 @@
+
+========== Checkpoint A(3) - avalanche ==========
+SHA3-256 original  ("abc"): 3a985da74fe225b2045c172d6bd390bd855f086e3e9d525b46bfe24511431532
+SHA3-256 1-bit flip("`bc"): ac2289a4b664c98e8b88e771c0f1ecb54f397c2d9945a782f414e5511043bf11
+flipped output bits: 120 / 256 (46.9%)
+over all 24 single-bit flips: mean 126.17, min 109, max 140 (ideal 128)
+SHA256 original  ("abc"): ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+SHA256 1-bit flip("`bc"): 89f900390e14d37c405c75244fb086aa35b54c0fb6ec3638c1c21451d4743d11
+flipped output bits: 112 / 256 (43.8%)
+over all 24 single-bit flips: mean 128.25, min 112, max 148 (ideal 128)

@@ -1,0 +1,80 @@
+
+========== A4 - CMake configure + build ==========
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so.3 (found suitable version "3.0.13", minimum required is "3.0") found components: Crypto 
+-- OpenSSL version : 3.0.13
+-- OpenSSL include : /usr/include
+-- OpenSSL libcrypto: /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build
+/usr/bin/cmake -S"/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05" -B"/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/cmake -E cmake_progress_start "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build/CMakeFiles" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build//CMakeFiles/progress.marks"
+/usr/bin/gmake  -f CMakeFiles/Makefile2 all
+gmake[1]: Entering directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+/usr/bin/gmake  -f CMakeFiles/nt_hash.dir/build.make CMakeFiles/nt_hash.dir/depend
+gmake[2]: Entering directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+cd "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" && /usr/bin/cmake -E cmake_depends "Unix Makefiles" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build/CMakeFiles/nt_hash.dir/DependInfo.cmake" "--color="
+gmake[2]: Leaving directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+/usr/bin/gmake  -f CMakeFiles/nt_hash.dir/build.make CMakeFiles/nt_hash.dir/build
+gmake[2]: Entering directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+[ 16%] Building CXX object CMakeFiles/nt_hash.dir/src/nt_hash.cpp.o
+/usr/bin/g++ -DOPENSSL_API_COMPAT=30000 -Dnt_hash_EXPORTS  -O3 -DNDEBUG -std=gnu++17 -fPIC -fvisibility=hidden -MD -MT CMakeFiles/nt_hash.dir/src/nt_hash.cpp.o -MF CMakeFiles/nt_hash.dir/src/nt_hash.cpp.o.d -o CMakeFiles/nt_hash.dir/src/nt_hash.cpp.o -c "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/src/nt_hash.cpp"
+[ 33%] Linking CXX shared library "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/libnt_hash.so"
+/usr/bin/cmake -E cmake_link_script CMakeFiles/nt_hash.dir/link.txt --verbose=1
+/usr/bin/g++ -fPIC -O3 -DNDEBUG -shared -Wl,-soname,libnt_hash.so -o "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/libnt_hash.so" CMakeFiles/nt_hash.dir/src/nt_hash.cpp.o  -Wl,-rpath,"\$ORIGIN" /usr/lib/x86_64-linux-gnu/libcrypto.so.3 
+gmake[2]: Leaving directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+[ 33%] Built target nt_hash
+/usr/bin/gmake  -f CMakeFiles/hashcli.dir/build.make CMakeFiles/hashcli.dir/depend
+gmake[2]: Entering directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+cd "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" && /usr/bin/cmake -E cmake_depends "Unix Makefiles" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build/CMakeFiles/hashcli.dir/DependInfo.cmake" "--color="
+gmake[2]: Leaving directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+/usr/bin/gmake  -f CMakeFiles/hashcli.dir/build.make CMakeFiles/hashcli.dir/build
+gmake[2]: Entering directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+[ 50%] Building CXX object CMakeFiles/hashcli.dir/src/hashcli.cpp.o
+/usr/bin/g++   -O3 -DNDEBUG -std=gnu++17 -MD -MT CMakeFiles/hashcli.dir/src/hashcli.cpp.o -MF CMakeFiles/hashcli.dir/src/hashcli.cpp.o.d -o CMakeFiles/hashcli.dir/src/hashcli.cpp.o -c "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/src/hashcli.cpp"
+[ 66%] Linking CXX executable "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/hashcli"
+/usr/bin/cmake -E cmake_link_script CMakeFiles/hashcli.dir/link.txt --verbose=1
+/usr/bin/g++ -O3 -DNDEBUG CMakeFiles/hashcli.dir/src/hashcli.cpp.o -o "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/hashcli"  -Wl,-rpath,"\$ORIGIN:/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/libnt_hash.so" 
+gmake[2]: Leaving directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+[ 66%] Built target hashcli
+/usr/bin/gmake  -f CMakeFiles/avalanche.dir/build.make CMakeFiles/avalanche.dir/depend
+gmake[2]: Entering directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+cd "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" && /usr/bin/cmake -E cmake_depends "Unix Makefiles" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build/CMakeFiles/avalanche.dir/DependInfo.cmake" "--color="
+gmake[2]: Leaving directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+/usr/bin/gmake  -f CMakeFiles/avalanche.dir/build.make CMakeFiles/avalanche.dir/build
+gmake[2]: Entering directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+[ 83%] Building CXX object CMakeFiles/avalanche.dir/src/avalanche.cpp.o
+/usr/bin/g++   -O3 -DNDEBUG -std=gnu++17 -MD -MT CMakeFiles/avalanche.dir/src/avalanche.cpp.o -MF CMakeFiles/avalanche.dir/src/avalanche.cpp.o.d -o CMakeFiles/avalanche.dir/src/avalanche.cpp.o -c "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/src/avalanche.cpp"
+[100%] Linking CXX executable "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/avalanche"
+/usr/bin/cmake -E cmake_link_script CMakeFiles/avalanche.dir/link.txt --verbose=1
+/usr/bin/g++ -O3 -DNDEBUG CMakeFiles/avalanche.dir/src/avalanche.cpp.o -o "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/avalanche"  -Wl,-rpath,"\$ORIGIN:/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin" "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/libnt_hash.so" 
+gmake[2]: Leaving directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+[100%] Built target avalanche
+gmake[1]: Leaving directory '/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build'
+/usr/bin/cmake -E cmake_progress_start "/home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/build/CMakeFiles" 0
+
+========== build/bin ==========
+ls: cannot access 'build/bin': No such file or directory
+
+========== exported symbols (nm -D --defined-only | grep nt_) ==========
+0000000000001300 T nt_digest
+0000000000001400 T nt_digest_file
+0000000000001570 T nt_openssl_version
+
+========== ldd hashcli ==========
+	libnt_hash.so => /home/tk1ll3r/Thuong/UIT /2.1/NT219/week12/lab05/bin/libnt_hash.so (0x0000772e3e2d2000)
+	libcrypto.so.3 => /lib/x86_64-linux-gnu/libcrypto.so.3 (0x0000772e3d600000)
+
+========== ldd libnt_hash.so ==========
+	libcrypto.so.3 => /lib/x86_64-linux-gnu/libcrypto.so.3 (0x000070cbef200000)
+
+========== file ==========
+bin/avalanche:     ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=d8041374ac80856e7d3844f311f294692c143fd8, for GNU/Linux 3.2.0, not stripped
+bin/hashcli:       ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=056b3f1028cb7a10697dc7c71631bd49f2ba2217, for GNU/Linux 3.2.0, not stripped
+bin/libnt_hash.so: ELF 64-bit LSB shared object, x86-64, version 1 (SYSV), dynamically linked, BuildID[sha1]=13e22f1b77ec3424d6f9fb4e03febd2f93649469, not stripped

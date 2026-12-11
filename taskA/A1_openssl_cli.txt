@@ -1,0 +1,9 @@
+
+========== A1 - openssl dgst warm-up ==========
+00000000: 6162 63                                  abc
+SHA2-256(taskA/abc.txt)= ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+SHA3-256(taskA/abc.txt)= 3a985da74fe225b2045c172d6bd390bd855f086e3e9d525b46bfe24511431532
+SHA2-512/256(taskA/abc.txt)= 53048e2681941ef99b2e29b76b4c7dabe4c2d0c634fc6d46e0e2f13107e7af23
+SHAKE-128(taskA/abc.txt)= 5881092dd818bf5cf8a3ddb793fbcba7
+SHAKE-256(taskA/abc.txt)= 483366601360a8771c6863080cc4114d8db44530f8f1e1ee4f94ea37e78b5739
+ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad  taskA/abc.txt

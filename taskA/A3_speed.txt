@@ -1,0 +1,27 @@
+
+========== A5 - speed (64 MiB buffer), 3 runs each ==========
+SHA256        1724.8 MB/s   1c
+SHA256        2070.4 MB/s   1c
+SHA256        2107.5 MB/s   1c
+SHA512         949.1 MB/s   23
+SHA512         869.1 MB/s   23
+SHA512         866.9 MB/s   23
+SHA512-256     906.5 MB/s   59
+SHA512-256     938.9 MB/s   59
+SHA512-256     932.9 MB/s   59
+SHA3-256       636.4 MB/s   af
+SHA3-256       642.6 MB/s   af
+SHA3-256       599.3 MB/s   af
+SHA3-512       337.5 MB/s   63
+SHA3-512       339.9 MB/s   63
+SHA3-512       343.7 MB/s   63
+SHAKE128       765.7 MB/s   62
+SHAKE128       775.2 MB/s   62
+SHAKE128       785.4 MB/s   62
+SHAKE256       642.8 MB/s   a6
+SHAKE256       626.6 MB/s   a6
+SHAKE256       632.4 MB/s   a6
+
+========== CPU SHA extensions? ==========
+sha_ni
+model name	: Intel(R) Core(TM) 5 210H
